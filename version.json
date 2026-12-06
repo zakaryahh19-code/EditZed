@@ -1,0 +1,16 @@
+{
+  "version": "3.0.7",
+  "build": 307,
+  "notes": {
+    "ar": "إصدار تجريبي لاختبار التحديث داخل التطبيق: تغيير رقم الإصدار فقط.",
+    "en": "Test release to try in-app updating: version label change only."
+  },
+  "windows": {
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.0.7/EditZed-Setup-3.0.7.exe",
+    "sha256": "ccabaa1d2d898e084aa851638000b66eb69b13519581f9caca365e48791e3691"
+  },
+  "android": {
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.0.7/EditZed-3.0.7.apk",
+    "sha256": "a4e420e7dc82e5d6142d129cdb0f2030b3d6f1147e283d7b009527e46fdba568"
+  }
+}
