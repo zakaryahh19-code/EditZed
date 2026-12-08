@@ -1,18 +1,18 @@
 {
-  "version": "3.4.4",
-  "build": 324,
+  "version": "3.4.5",
+  "build": 328,
   "notes": {
-    "ar": "إصلاح انهيار الشاشة السوداء عند بدء التصدير في ويندوز، وإضافة امتداد الملف (.mp4) تلقائياً عند الحفظ.",
-    "en": "Fixed the black screen / restart when export starts on Windows, and the file extension (.mp4) is now added automatically when saving."
+    "ar": "إصلاح تجمّد الفيديو في التصدير السريع، وإصلاح فشل التصدير بالأبعاد العمودية (Shorts و 4:5).",
+    "en": "Fixed the video freezing in fast export, and fixed export failing at vertical sizes (Shorts and 4:5)."
   },
   "windows": {
-    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.4/EditZed-Setup.exe",
-    "sha256": "2477b25a328f1d41feca0a4a63833f13fdbf1d02d1bb90021eadd5496caf7a8c",
-    "size": 77324358
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-Setup-3.4.5.exe",
+    "sha256": "0ef1b4e3ec216635fa17682d7402c1b6c0b363e935863e7645c48ee5cde75072",
+    "size": 77364896
   },
   "android": {
-    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.4/EditZed.apk",
-    "sha256": "0bea38f02fbcb5af55e2581b9e92709b52ffe0bd77f6729235c081d4ee172431",
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-3.4.5.apk",
+    "sha256": "6cc3876f26c29f4cd3cd7ba267b1ad953a55ef414c7af6ea5c59a4462e5e3222",
     "size": 528957
   }
 }
