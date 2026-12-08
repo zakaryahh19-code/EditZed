@@ -2,13 +2,18 @@
   "version": "3.4.5",
   "build": 328,
   "notes": {
-    "ar": "إصلاح تجمّد الفيديو في التصدير السريع، وإصلاح فشل التصدير بالأبعاد العمودية (Shorts و 4:5).",
-    "en": "Fixed the video freezing in fast export, and fixed export failing at vertical sizes (Shorts and 4:5)."
+    "ar": "إصلاح تجمّد الفيديو في التصدير السريع، وإصلاح فشل التصدير بالأبعاد العمودية (Shorts و 4:5). يتميز التطبيق بأن حجمه صغير جدا على الاندرويد لانه يستعمل خاصية webview ولا يحتاج إلى مكتبات معقدة.",
+    "en": "Fixed the video freezing in fast export, and fixed export failing at vertical sizes (Shorts and 4:5). The app is very small on Android because it uses the WebView feature and does not need complex libraries."
   },
   "windows": {
     "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-Setup-3.4.5.exe",
     "sha256": "0ef1b4e3ec216635fa17682d7402c1b6c0b363e935863e7645c48ee5cde75072",
     "size": 77364896
+  },
+  "linux": {
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-3.4.5-x86_64.AppImage",
+    "sha256": "8f3688532e055d387735a47a0d666c4ac7a451af9ba741be4460b1295c2a1edb",
+    "size": 95578616
   },
   "android": {
     "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-3.4.5.apk",
