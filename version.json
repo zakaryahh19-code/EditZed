@@ -1,23 +1,23 @@
 {
-  "version": "3.4.5",
-  "build": 328,
+  "version": "3.5.0",
+  "build": 358,
   "notes": {
-    "ar": "إصلاح تجمّد الفيديو في التصدير السريع، وإصلاح فشل التصدير بالأبعاد العمودية (Shorts و 4:5). يتميز التطبيق بأن حجمه صغير جدا على الاندرويد لانه يستعمل خاصية webview ولا يحتاج إلى مكتبات معقدة.",
-    "en": "Fixed the video freezing in fast export, and fixed export failing at vertical sizes (Shorts and 4:5). The app is very small on Android because it uses the WebView feature and does not need complex libraries."
+    "ar": "محرر الصور ومحرر الفيديو في تطبيق واحد مع شاشة رئيسية تختار بينهما. إصلاح تصدير الأندرويد بالأبعاد 9:16 و 4:5، وإصلاح الصوت الصامت في ويندوز، وإضافة ترتيب المسارات بالسحب، وحفظ تلقائي كل بضع ثوان مع استعادة المشروع إذا أُغلق التطبيق، وإعادة بناء مثبت ويندوز ليصنع اختصاراً على سطح المكتب وفي قائمة ابدأ.",
+    "en": "The image editor and the video editor in one app, with a home screen to choose between them. Fixed Android exports coming out wrong at 9:16 and 4:5, fixed silent audio on Windows, added track reordering by dragging, autosaves every few seconds and restores your project if the app closes, and rebuilt the Windows installer so it creates a desktop shortcut and a Start menu entry."
   },
   "windows": {
-    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-Setup-3.4.5.exe",
-    "sha256": "0ef1b4e3ec216635fa17682d7402c1b6c0b363e935863e7645c48ee5cde75072",
-    "size": 77364896
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.5.0/EditZed-Setup-3.5.0.exe",
+    "sha256": "a1f075673affaece12865907589de49693710cdc6b079a2e1e392ac2c86b6f26",
+    "size": 79128463
   },
   "linux": {
-    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-3.4.5-x86_64.AppImage",
-    "sha256": "8f3688532e055d387735a47a0d666c4ac7a451af9ba741be4460b1295c2a1edb",
-    "size": 95578616
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.5.0/EditZed-3.5.0-x86_64.AppImage",
+    "sha256": "2117d232cb97cb266068961f1db2fbc5f920f46a63ce445df619d2268f49149e",
+    "size": 96082424
   },
   "android": {
-    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.4.5/EditZed-3.4.5.apk",
-    "sha256": "6cc3876f26c29f4cd3cd7ba267b1ad953a55ef414c7af6ea5c59a4462e5e3222",
-    "size": 528957
+    "url": "https://github.com/zakaryahh19-code/EditZed/releases/download/v3.5.0/EditZed-3.5.0.apk",
+    "sha256": "8ed3b5dae8b6fbee55c5ee6e50ac222b0dcfb34580457fa242b9500d12ab5bf2",
+    "size": 2319137
   }
 }
